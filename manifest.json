@@ -1,0 +1,22 @@
+{
+  "name": "Cálculo Certo CLT",
+  "short_name": "Cálculo CLT",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0c0c0c",
+  "theme_color": "#d4af37",
+  "description": "Calculadora completa para trabalhadores CLT: Rescisão, Férias e Salário Líquido.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "orientation": "portrait"
+}
